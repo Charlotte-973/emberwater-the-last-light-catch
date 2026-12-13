@@ -1,0 +1,6 @@
+[
+  { "name": "1-cover.jpg", "query": "?shot=cover&seed=7" },
+  { "name": "2-bite.jpg", "query": "?shot=bite&seed=7" },
+  { "name": "3-reel.jpg", "query": "?shot=reel&seed=7" },
+  { "name": "4-shop.jpg", "query": "?shot=shop&seed=7" }
+]
